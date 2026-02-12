@@ -1,0 +1,22 @@
+#.gitignore
+
+#Cache
+__pycache__/
+
+#Output directories
+
+generated/
+
+generated_remasking/
+
+#Output files
+
+final_generated_code.py
+
+generated_code.txt
+
+results.txt
+
+#Other
+
+imgs/

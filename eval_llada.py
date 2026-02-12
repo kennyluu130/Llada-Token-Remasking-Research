@@ -148,6 +148,7 @@ class LLaDAEvalHarness(LM):
             logits = un_logits + (self.cfg + 1) * (logits - un_logits)
         return logits[:, :batch.shape[1]]
 
+    #ELBO approx.
     @torch.no_grad()
     def get_loglikelihood(self, prefix, target):
         seq = torch.concatenate([prefix, target])[None, :]
